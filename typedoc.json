@@ -1,0 +1,12 @@
+{
+  "entryPointStrategy": "expand",
+  "entryPoints": ["./src"],
+  "out": "docs",
+  "name": "Práctica 7 -  Patrones de Diseño",
+  "includeVersion": true,
+  "exclude": ["**/*.spec.ts", "node_modules"],
+  "theme": "default",
+  "readme": "README.md",
+  "disableSources": false,
+  "cleanOutputDir": true
+}
