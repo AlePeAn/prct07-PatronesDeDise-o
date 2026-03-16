@@ -2,7 +2,7 @@ import { describe, it, expect, vi, beforeEach } from 'vitest';
 // Importamos desde la carpeta src
 import { CanalDeYouTube, Usuario } from '../src/obsever';
 
-describe('Patrón Observer', () => {
+describe('Prueba Observer', () => {
   let canalTech: CanalDeYouTube;
   let user1: Usuario;
   let user2: Usuario;
@@ -15,7 +15,7 @@ describe('Patrón Observer', () => {
   });
 
   it('debería notificar a todos los suscriptores cuando se sube un video', () => {
-    // Espiamos el método 'actualizar' de ambos usuarios
+
     const spyUser1 = vi.spyOn(user1, 'actualizar');
     const spyUser2 = vi.spyOn(user2, 'actualizar');
 
